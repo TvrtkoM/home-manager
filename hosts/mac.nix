@@ -1,11 +1,8 @@
-# Work MacBook (Apple Silicon): a trimmed-down subset of the Linux setup.
-{ config, pkgs, ... }:
+# Work MacBook (Apple Silicon): common.nix plus the macOS-only bits.
+{ ... }:
 
 {
-  imports = [
-    ../modules/common.nix
-    ../modules/php.nix
-  ];
+  imports = [ ../modules/common.nix ];
 
   home.username = "tvrtkomajstorovic";
   home.homeDirectory = "/Users/tvrtkomajstorovic";

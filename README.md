@@ -8,7 +8,7 @@ right one on each machine:
 | Linux (personal)       | `tvrtko-majstorovic` | `hosts/linux.nix` |
 | MacBook (work, Apple Silicon) | `tvrtkomajstorovic`  | `hosts/mac.nix`   |
 
-Shared config lives in `modules/` (`common.nix`, `php.nix`); each host file imports what it needs.
+Shared config lives in `modules/common.nix`; host files only add platform-specific bits (clipboard, Nix PATH setup).
 
 On the Mac, Nix has to be the multi-user install (e.g. the Determinate Systems installer, which enables flakes). Then:
 
